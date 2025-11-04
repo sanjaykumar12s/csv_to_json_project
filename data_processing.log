@@ -1,0 +1,15 @@
+2025-11-05 00:44:27,252 - INFO - CSV file 'sales_Data.csv' read successfully.
+2025-11-05 00:44:27,261 - WARNING - Skipping row with invalid date format: {'id': '1', 'item': 'Laptop', 'price': '55000', 'date': '02-11-2025'}
+2025-11-05 00:44:27,261 - WARNING - Skipping row with invalid date format: {'id': '2', 'item': 'Mouse', 'price': '700', 'date': '01-11-2025'}
+2025-11-05 00:44:27,261 - WARNING - Skipping row with invalid date format: {'id': '3', 'item': 'Keyboard', 'price': '1500', 'date': '31-10-2025'}
+2025-11-05 00:44:27,261 - WARNING - Skipping invalid row: {'id': '4', 'item': '', 'price': '1200', 'date': '30-10-2025'}
+2025-11-05 00:44:27,261 - WARNING - Skipping invalid row: {'id': '5', 'item': 'Monitor', 'price': '8000', 'date': ''}
+2025-11-05 00:44:27,261 - INFO - Data cleaning completed. 0 valid rows retained.
+2025-11-05 00:44:27,263 - INFO - Cleaned data written to 'clean_sales_data.json' successfully.
+2025-11-05 00:44:27,263 - INFO - Data processing script completed.
+2025-11-05 00:47:46,805 - INFO - CSV file 'sales_Data.csv' read successfully.
+2025-11-05 00:47:46,809 - WARNING - Skipping invalid row: {'id': '4', 'item': '', 'price': '1200', 'date': '30-10-2025'}
+2025-11-05 00:47:46,809 - WARNING - Skipping invalid row: {'id': '5', 'item': 'Monitor', 'price': '8000', 'date': ''}
+2025-11-05 00:47:46,809 - INFO - Data cleaning completed. 3 valid rows retained.
+2025-11-05 00:47:46,810 - INFO - Cleaned data written to 'clean_sales_data.json' successfully.
+2025-11-05 00:47:46,810 - INFO - Data processing script completed.
